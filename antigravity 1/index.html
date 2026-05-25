@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Sampreet I Sakri | Engineering Portfolio</title>
+  <meta name="description" content="Personal portfolio of Sampreet I Sakri, a highly motivated 1st-year engineering student at Jain College of Engineering. Discover coding projects, engineering skills, and academic background.">
+  <meta name="keywords" content="Sampreet I Sakri, Jain College of Engineering, Portfolio, Web Developer, Engineering Student, Coding, Python, C, Student Developer">
+  <meta name="author" content="Sampreet I Sakri">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/avatar.png">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles.css">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Background Glow Orbs -->
+  <div class="glow-orb orb-1"></div>
+  <div class="glow-orb orb-2"></div>
+  <div class="glow-orb orb-3"></div>
+
+  <!-- Custom Cursor Followers (Desktop Only) -->
+  <div class="custom-cursor-dot" id="cursor-dot"></div>
+  <div class="custom-cursor-ring" id="cursor-ring"></div>
+
+  <!-- ==========================================
+     HEADER / NAVIGATION
+     ========================================== -->
+  <header class="header" id="main-header">
+    <div class="nav-container">
+      <a href="#hero" class="logo cursor-interactive">
+        <span>SAMPREET SAKRI</span><div class="logo-dot"></div>
+      </a>
+      
+      <button class="nav-toggle cursor-interactive" id="menu-toggle" aria-label="Toggle Menu">
+        <i class="fa-solid fa-bars-staggered"></i>
+      </button>
+      
+      <nav>
+        <ul class="nav-links" id="nav-menu">
+          <li><a href="#hero" class="cursor-interactive">Home</a></li>
+          <li><a href="#about" class="cursor-interactive">About</a></li>
+          <li><a href="#education" class="cursor-interactive">Education</a></li>
+          <li><a href="#skills" class="cursor-interactive">Skills</a></li>
+          <li><a href="#projects" class="cursor-interactive">Projects</a></li>
+          <li><a href="#contact" class="cursor-interactive">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================
+       HERO SECTION
+       ========================================== -->
+    <section class="hero" id="hero">
+      <!-- Interactive Particle Canvas Background -->
+      <canvas class="hero-canvas" id="canvas-particles"></canvas>
+      
+      <div class="container">
+        <div class="hero-content-wrapper">
+          <div class="hero-interactive-elements">
+            <span class="hero-welcome">Welcome to my space</span>
+            <h1>
+              Hi, I'm <br>
+              <span class="gradient-text">Sampreet I Sakri</span>
+            </h1>
+            <div class="hero-subtitle">
+              <span id="typed-text"></span><span class="typed-cursor">|</span>
+            </div>
+            <p class="hero-desc">
+              I am a passionate 1st-year engineering student at **Jain College of Engineering**. Intrigued by technology and programming, I love creating clean digital solutions and learning new tech stacks.
+            </p>
+            <div class="btn-group">
+              <a href="#projects" class="btn btn-primary cursor-interactive">
+                View My Projects <i class="fa-solid fa-arrow-trend-up"></i>
+              </a>
+              <a href="#contact" class="btn btn-secondary cursor-interactive">
+                Let's Connect <i class="fa-regular fa-envelope"></i>
+              </a>
+            </div>
+          </div>
+          
+          <div class="hero-visual-card">
+            <div class="glass-card hero-branding-card">
+              <div class="brand-avatar-wrapper">
+                <img src="assets/logo.svg" alt="Sampreet I Sakri Monogram Logo" class="brand-avatar">
+              </div>
+              <h2 class="brand-title">Sampreet I Sakri</h2>
+              <span class="brand-subtitle">Innovator & Developer</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+       ABOUT ME SECTION
+       ========================================== -->
+    <section class="about section-reveal" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="reveal">
+            <div class="glass-card" style="padding: 45px 40px; text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 320px; background: radial-gradient(circle at 10% 20%, rgba(141, 67, 255, 0.08) 0%, rgba(6, 214, 240, 0.03) 90%), var(--glass-bg);">
+              <div class="logo-badge" style="width: 100px; height: 100px; border-radius: 20px; background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary)); display: flex; align-items: center; justify-content: center; font-size: 2.2rem; font-family: var(--font-heading); font-weight: 800; color: var(--text-primary); box-shadow: 0 0 30px rgba(141, 67, 255, 0.45); margin-bottom: 24px;">
+                SS
+              </div>
+              <h3 style="font-size: 1.6rem; margin-bottom: 6px; font-family: var(--font-heading); font-weight: 700;">Sampreet Sakri</h3>
+              <span style="font-size: 0.9rem; color: var(--accent-secondary); font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 16px;">Student Developer</span>
+              <p style="font-size: 0.95rem; line-height: 1.5; color: var(--text-secondary);">Designing & engineering premium digital experiences.</p>
+            </div>
+          </div>
+          
+          <div class="about-details reveal">
+            <h2 class="gradient-text" style="font-size: clamp(2rem, 3.5vw, 3rem); margin-bottom: 20px;">About Me</h2>
+            <h3>Pioneering My Engineering Journey</h3>
+            <p>
+              I am a highly motivated Web Developer and Engineering Student currently in my first year at **Jain College of Engineering**. Specializing in rapid prototyping, agile collaboration, and building high-performance web systems, I am dedicated to combining core mathematical models with modern frontend technologies.
+            </p>
+            <p>
+              As an aspiring software developer, I focus heavily on core computer engineering fundamentals, programming design, and algorithmic problem-solving. I am passionate about engineering clean digital solutions that address practical, real-world problems.
+            </p>
+            
+            <div class="academic-badge">
+              <div class="badge-icon"><i class="fa-solid fa-building-columns"></i></div>
+              <div class="badge-text">
+                <h4>Jain College of Engineering</h4>
+                <p>Bachelor of Engineering • 1st Year (BE 2025 - 2029)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+       EDUCATION SECTION
+       ========================================== -->
+    <section class="education section-reveal" id="education">
+      <div class="container">
+        <div class="section-intro reveal">
+          <h2 class="gradient-text">Academic Roadmap</h2>
+          <p>A look at my structured educational journey and milestones achieved along the way.</p>
+        </div>
+        
+        <div class="timeline">
+          <!-- College -->
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="glass-card timeline-content">
+              <div class="timeline-header">
+                <h3 class="timeline-inst">Jain College of Engineering</h3>
+                <span class="timeline-date">2025 - Present</span>
+              </div>
+              <h4 class="timeline-sub">Bachelor of Engineering (B.E.) • 1st Year</h4>
+              <p>Focusing on foundational engineering sciences, engineering mathematics, core computer concepts, and practical lab experiments. Actively participating in campus tech clubs and developer societies.</p>
+            </div>
+          </div>
+          
+          <!-- Pre-University -->
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="glass-card timeline-content">
+              <div class="timeline-header">
+                <h3 class="timeline-inst">Benakatti PU Science College, Vijayapur</h3>
+                <span class="timeline-date">2023 - 2025</span>
+              </div>
+              <h4 class="timeline-sub">Major: Physics, Chemistry, Mathematics & Computer Science</h4>
+              <p>Acquired strong analytical foundations in science and mathematics. Handled early software logic and introductory coding projects using foundational programming languages.</p>
+            </div>
+          </div>
+          
+          <!-- High School -->
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="glass-card timeline-content">
+              <div class="timeline-header">
+                <h3 class="timeline-inst">Shree Revanasiddeshwara High School</h3>
+                <span class="timeline-date">Graduated 2023</span>
+              </div>
+              <h4 class="timeline-sub">Secondary School Education</h4>
+              <p>Completed general high school curriculum with strong focus on basic science, mathematics, and primary logical reasoning. Participated in local science exhibitions and co-curricular projects.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+       SKILLS SECTION
+       ========================================== -->
+    <section class="skills section-reveal" id="skills">
+      <div class="container">
+        <div class="section-intro reveal">
+          <h2 class="gradient-text">Technical Skills</h2>
+          <p>My core capabilities in coding, designing interfaces, and using tools to bring engineering projects to life.</p>
+        </div>
+        
+        <div class="skills-grid">
+          <!-- Programming Languages -->
+          <div class="glass-card skill-category reveal">
+            <h3><i class="fa-solid fa-code" style="color: var(--accent-primary);"></i> Languages</h3>
+            <div class="skills-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">C Programming</span>
+                  <span class="skill-percent">80%</span>
+                </div>
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-bar" data-width="80%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Python</span>
+                  <span class="skill-percent">70%</span>
+                </div>
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-bar" data-width="70%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Web Development -->
+          <div class="glass-card skill-category reveal">
+            <h3><i class="fa-solid fa-laptop-code" style="color: var(--accent-secondary);"></i> Web Development</h3>
+            <div class="skills-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">HTML5 / CSS3</span>
+                  <span class="skill-percent">85%</span>
+                </div>
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-bar" data-width="85%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">JavaScript (ES6+)</span>
+                  <span class="skill-percent">65%</span>
+                </div>
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-bar" data-width="65%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Core Engineering & Tools -->
+          <div class="glass-card skill-category reveal">
+            <h3><i class="fa-solid fa-toolbox" style="color: var(--accent-tertiary);"></i> Tools & core</h3>
+            <div class="skills-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Git & GitHub</span>
+                  <span class="skill-percent">75%</span>
+                </div>
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-bar" data-width="75%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">VS Code / Dev Environments</span>
+                  <span class="skill-percent">85%</span>
+                </div>
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-bar" data-width="85%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+       PROJECTS SECTION
+       ========================================== -->
+    <section class="projects section-reveal" id="projects">
+      <div class="container">
+        <div class="section-intro reveal">
+          <h2 class="gradient-text">Featured Work</h2>
+          <p>An exploration of software projects and dashboards built to address practical and campus challenges.</p>
+        </div>
+        
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <div class="glass-card project-card reveal">
+            <div class="project-img-wrapper">
+              <div class="project-img-fallback" style="background: linear-gradient(135deg, rgba(141, 67, 255, 0.25), rgba(315, 95, 60, 0.25));">
+                <i class="fa-solid fa-calculator"></i>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="project-tag">FINANCE</span>
+                <span class="project-tag">CALCULATOR</span>
+                <span class="project-tag">WEB</span>
+              </div>
+              <h3>ECOCALC</h3>
+              <p class="project-desc">
+                A comprehensive financial calculator platform featuring SIP, EMI, GST, and retirement planning tools.
+              </p>
+              <a href="https://lovable.dev/projects/8d10e8cd-8956-4964-9633-ae4592fe80ef" target="_blank" rel="noopener noreferrer" class="project-link cursor-interactive">
+                Explore Project <i class="fa-solid fa-chevron-right"></i>
+              </a>
+            </div>
+          </div>
+          
+          <!-- Project 2 -->
+          <div class="glass-card project-card reveal">
+            <div class="project-img-wrapper">
+              <div class="project-img-fallback" style="background: linear-gradient(135deg, rgba(6, 214, 240, 0.25), rgba(141, 67, 255, 0.25));">
+                <i class="fa-solid fa-shield-halved"></i>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="project-tag">Node.js</span>
+                <span class="project-tag">Security</span>
+                <span class="project-tag">Real-Time</span>
+              </div>
+              <h3>SafeCheck Hub</h3>
+              <p class="project-desc">
+                A comprehensive real-time safety auditing and compliance platform. Engineered secure data ingestion pipelines that optimized compliance checks by **[X]%** and protected **[Number]+ checklists**.
+              </p>
+              <a href="#" class="project-link cursor-interactive">
+                Explore Project <i class="fa-solid fa-chevron-right"></i>
+              </a>
+            </div>
+          </div>
+          
+          <!-- Project 3 -->
+          <div class="glass-card project-card reveal">
+            <div class="project-img-wrapper">
+              <div class="project-img-fallback" style="background: linear-gradient(135deg, rgba(315, 95, 60, 0.25), rgba(6, 214, 240, 0.25));">
+                <i class="fa-solid fa-robot"></i>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="project-tag">Embedded</span>
+                <span class="project-tag">Hardware</span>
+                <span class="project-tag">Leadership</span>
+              </div>
+              <h3>College Robotics Club</h3>
+              <p class="project-desc">
+                Led cross-functional teams in planning, design, and software integration for autonomous robots. Managed project schedules, hardware logistics, and agile sprints to compete in national-level robotic challenges.
+              </p>
+              <a href="#" class="project-link cursor-interactive">
+                Explore Project <i class="fa-solid fa-chevron-right"></i>
+              </a>
+            </div>
+          </div>
+          
+          <!-- Project 4 -->
+          <div class="glass-card project-card reveal">
+            <div class="project-img-wrapper">
+              <div class="project-img-fallback" style="background: linear-gradient(135deg, rgba(6, 214, 240, 0.25), rgba(315, 95, 60, 0.25));">
+                <i class="fa-solid fa-wifi"></i>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="project-tag">NETWORK</span>
+                <span class="project-tag">INTERNET</span>
+                <span class="project-tag">WEB</span>
+              </div>
+              <h3>Hi Speed Broadband</h3>
+              <p class="project-desc">
+                A high-speed broadband network platform.
+              </p>
+              <a href="https://lovable.dev/projects/191363ad-9fd3-4240-a311-44468228c547" target="_blank" rel="noopener noreferrer" class="project-link cursor-interactive">
+                Explore Project <i class="fa-solid fa-chevron-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+       CONTACT SECTION
+       ========================================== -->
+    <section class="contact section-reveal" id="contact">
+      <div class="container">
+        <div class="glass-card contact-container reveal">
+          <div class="contact-info">
+            <div class="contact-header">
+              <h2 class="gradient-text">Let's Connect</h2>
+              <p>Have an interesting opportunity, project idea, or just want to chat about engineering? Hit me up!</p>
+            </div>
+            
+            <div class="contact-details-list">
+              <div class="contact-item">
+                <div class="contact-icon"><i class="fa-regular fa-envelope"></i></div>
+                <div class="contact-text">
+                  <h4>Email</h4>
+                  <p>sampreet.sakri@example.com</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                <div class="contact-text">
+                  <h4>Mobile</h4>
+                  <p>6360925376</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
+                <div class="contact-text">
+                  <h4>GitHub</h4>
+                  <p><a href="https://github.com/sampreeth6360-commits" target="_blank" rel="noopener noreferrer" class="cursor-interactive accent-glow-text">github.com/sampreeth6360-commits</a></p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+                <div class="contact-text">
+                  <h4>LinkedIn</h4>
+                  <p><a href="https://www.linkedin.com/in/sampreet-sakri-301375386?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="cursor-interactive accent-glow-text">LinkedIn Profile</a></p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div class="contact-text">
+                  <h4>Location</h4>
+                  <p>Jain College of Engineering, Belagavi, Karnataka</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+          
+          <div class="contact-form-wrapper" style="background: rgba(255, 255, 255, 0.02); border-left: 1px solid var(--glass-border);">
+            <form id="contact-form">
+              <div class="form-group">
+                <input type="text" id="form-name" class="form-input cursor-interactive" placeholder=" " required>
+                <label for="form-name" class="form-label">Full Name</label>
+              </div>
+              <div class="form-group">
+                <input type="email" id="form-email" class="form-input cursor-interactive" placeholder=" " required>
+                <label for="form-email" class="form-label">Email Address</label>
+              </div>
+              <div class="form-group">
+                <textarea id="form-message" class="form-input cursor-interactive" placeholder=" " required></textarea>
+                <label for="form-message" class="form-label">Your Message</label>
+              </div>
+              <button type="submit" class="submit-btn cursor-interactive">
+                Send Message <i class="fa-solid fa-paper-plane" style="margin-left: 8px;"></i>
+              </button>
+              <div class="form-message" id="form-feedback"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================
+     FOOTER
+     ========================================== -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="logo cursor-interactive" style="font-size: 1.3rem;">
+        <span>SAMPREET SAKRI</span><div class="logo-dot"></div>
+      </div>
+      <p>&copy; 2026 Sampreet I Sakri. Built with passion at Jain College of Engineering. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
